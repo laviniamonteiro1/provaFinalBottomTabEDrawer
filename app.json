@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Prova",
+    "slug": "prova",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "prova",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.otavio.prova"
+    },
+    "android": {
+      "package": "com.otavio.prova"
+    }
+  }
+}
